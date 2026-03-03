@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liverpool SSO · Portal Corporativo</title>
+  <meta name="description"
+    content="Portal de inicio de sesión único (SSO) para colaboradores de El Puerto de Liverpool" />
+  <!-- Google Fonts: identidad tipográfica Liverpool -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Josefin+Sans:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --lpl-pink: #E91E8C;
+      --lpl-pink-dark: #D81B60;
+      --lpl-pink-light: #FDE8F3;
+      --lpl-pink-soft: #F8BBD9;
+      --lpl-pale-rose: #FFF0F7;
+      --lpl-black: #0A0A0A;
+      --lpl-charcoal: #1C1C1C;
+      --lpl-gray: #757575;
+      --lpl-border: #F0C8E0;
+      --lpl-white: #FFFFFF;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'DM Sans', 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--lpl-pale-rose);
+      color: var(--lpl-black);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button {
+      font-family: inherit;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
